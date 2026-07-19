@@ -66,7 +66,8 @@ Key parameters in `R/00_config.R`:
 source("main.R")
 ```
 
-The pipeline runs sequentially through all modules and writes the final panel to `output/cpi_microdata.Rda`.
+The pipeline runs sequentially through all modules and writes the final panel to `output/cpi_microdata.Rda`. Running the full pipeline for the complete sample (May 2000--December 2025) takes approximately 45 minutes on a standard workstation (24 GB RAM) and requires approximately 1.5 GB of free disk space for raw, intermediate, and output files.
+
 
 ---
 
